@@ -1,0 +1,341 @@
+[
+  {
+    "id": "RW-101",
+    "title": "Fuzzhollow",
+    "slug": "fuzzhollow",
+    "brand": "FUZZHOLLOW",
+    "kind": "3d",
+    "category": "3D & Interactive",
+    "description": "One-screen music studio hero featuring a real-time WebGL2 torus covered in 190,000 instanced fur strands. The left half renders a live two-pass Gaussian frosted glass blur while the right half stays razor sharp, with spring-physics cursor stroking and four smooth-blending color looks.",
+    "tags": [
+      "WebGL2",
+      "Music Studio",
+      "Fur Simulation",
+      "Interactive"
+    ],
+    "previewImage": "/images/previews/fuzzhollow.webp",
+    "thumbnailImage": "/images/previews/fuzzhollow-thumb.webp",
+    "animationTypes": [
+      "3D",
+      "Interactive",
+      "Colorful",
+      "Light"
+    ],
+    "techniques": [
+      "190k instanced WebGL2 hair ribbons",
+      "Two-pass separable Gaussian frosted glass",
+      "96x28 spring-physics fur brushing"
+    ],
+    "technologies": [
+      "WebGL2",
+      "GLSL",
+      "Plain JS",
+      "Poppins"
+    ],
+    "styles": [
+      "Artistic",
+      "Bold",
+      "Minimal"
+    ],
+    "theme": "light",
+    "featured": true,
+    "popularity": 99,
+    "createdAt": "2026-12-25",
+    "demoRoute": "/fuzzhollow",
+    "layout": "cinematic",
+    "palette": {
+      "bg": "#FCBFAC",
+      "surface": "#F3B3BB",
+      "text": "#521A27",
+      "accent": "#E23A5F",
+      "muted": "#9C163A",
+      "ink": "#521A27"
+    },
+    "headline": "Sound You Can",
+    "headlineItalic": "Hold.",
+    "subline": "Write it | Record it | Release it.",
+    "ctaLabel": "BOOK A DAY",
+    "nav": [
+      "Mixing",
+      "Records",
+      "Bookings"
+    ],
+    "stats": [
+      {
+        "value": "190K",
+        "label": "Live fur strands"
+      },
+      {
+        "value": "4",
+        "label": "Color looks"
+      },
+      {
+        "value": "6.7s",
+        "label": "Cubic loop"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Sunset",
+        "subtitle": "Warm tangerine to hot pink",
+        "tag": "Look 01"
+      },
+      {
+        "title": "Candy floss",
+        "subtitle": "Rose pink to sky blue",
+        "tag": "Look 02"
+      }
+    ],
+    "mediaKeys": []
+  },
+  {
+    "id": "RW-102",
+    "title": "MindAI",
+    "slug": "mindai",
+    "brand": "MINDAI",
+    "kind": "website",
+    "category": "AI Products",
+    "description": "Single-screen editorial hero for MindAI where a translucent iridescent 3D figure turns smoothly in response to horizontal mouse travel using a seek-gated 24fps video scrub engine, paired with a strict 1594x987 rem unit system and Web Animations API entrance choreography.",
+    "tags": [
+      "Cognitive AI",
+      "Mouse Scrub",
+      "Editorial",
+      "Video"
+    ],
+    "previewImage": "/images/previews/mindai.webp",
+    "thumbnailImage": "/images/previews/mindai-thumb.webp",
+    "animationTypes": [
+      "Interactive",
+      "Cinematic",
+      "Minimal",
+      "Light"
+    ],
+    "techniques": [
+      "Seek-gated mouse-scrub video dial",
+      "Multiply blend cutout masking",
+      "1594x987 exact rem unit grid"
+    ],
+    "technologies": [
+      "HTML5",
+      "CSS",
+      "WAAPI",
+      "Questrial"
+    ],
+    "styles": [
+      "Editorial",
+      "Futuristic",
+      "Minimal"
+    ],
+    "theme": "light",
+    "featured": true,
+    "popularity": 98,
+    "createdAt": "2026-12-25",
+    "demoRoute": "/mindai",
+    "layout": "cinematic",
+    "palette": {
+      "bg": "#F6EAF2",
+      "surface": "#FFFFFF",
+      "text": "#000000",
+      "accent": "#111111",
+      "muted": "#555555",
+      "ink": "#000000"
+    },
+    "headline": "Where Your Mind",
+    "headlineItalic": "Meets the Impossible",
+    "subline": "MindAI is a new way to interact with technology — a cognitive system that understands your vision.",
+    "ctaLabel": "Experience",
+    "nav": [
+      "Experience",
+      "Pricing",
+      "FAQ",
+      "Resources"
+    ],
+    "stats": [
+      {
+        "value": "97",
+        "label": "Scrub frames"
+      },
+      {
+        "value": "24fps",
+        "label": "Short GOP"
+      },
+      {
+        "value": "1:1",
+        "label": "Pointer dial"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Vision",
+        "subtitle": "Cognitive interface",
+        "tag": "Tag 01"
+      },
+      {
+        "title": "Mind",
+        "subtitle": "Human-centered AI",
+        "tag": "Tag 02"
+      }
+    ],
+    "mediaKeys": []
+  },
+  {
+    "id": "RW-103",
+    "title": "Vibrant Wellness",
+    "slug": "vibrant-wellness",
+    "brand": "VIBRANT WELLNESS",
+    "kind": "website",
+    "category": "Health & Wellness",
+    "description": "Full-viewport holistic wellness hero with looping atmospheric background video and precision liquid-glass UI overlays featuring gradient mask-composite borders, community avatar badge, animated mobile drawer, and minimalist bottom stat blocks.",
+    "tags": [
+      "Wellness",
+      "Liquid Glass",
+      "Video Background",
+      "Holistic"
+    ],
+    "previewImage": "/images/previews/vibrant-wellness.webp",
+    "thumbnailImage": "/images/previews/vibrant-wellness-thumb.webp",
+    "animationTypes": [
+      "Video Background",
+      "Cinematic",
+      "Minimal",
+      "Dark"
+    ],
+    "techniques": [
+      "Mask-composite liquid glass borders",
+      "Backdrop luminosity blending",
+      "Animated SVG menu/close swap"
+    ],
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Lucide"
+    ],
+    "styles": [
+      "Glassmorphic",
+      "Organic",
+      "Minimal"
+    ],
+    "theme": "dark",
+    "featured": true,
+    "popularity": 97,
+    "createdAt": "2026-12-25",
+    "demoRoute": "/vibrant-wellness",
+    "layout": "cinematic",
+    "palette": {
+      "bg": "#0B1210",
+      "surface": "#14201C",
+      "text": "#FFFFFF",
+      "accent": "#A7F3D0",
+      "muted": "#9CA3AF",
+      "ink": "#FFFFFF"
+    },
+    "headline": "Heal Your Body",
+    "headlineItalic": "Naturally",
+    "subline": "Holistic wellness. Transformative results.",
+    "ctaLabel": "Begin Your Journey",
+    "nav": [
+      "Home",
+      "Our Approach",
+      "Healing Methods"
+    ],
+    "stats": [
+      {
+        "value": "48 Hours",
+        "label": "Initial Consultation"
+      },
+      {
+        "value": "1:1",
+        "label": "Healing Sessions"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Holistic Path",
+        "subtitle": "Natural wellness rituals",
+        "tag": "Method 01"
+      }
+    ],
+    "mediaKeys": []
+  },
+  {
+    "id": "RW-104",
+    "title": "Aurai",
+    "slug": "aurai",
+    "brand": "AURAI",
+    "kind": "website",
+    "category": "Health & Wellness",
+    "description": "Full-screen hero for Aurai, an always-on AI wellness companion built by therapists. Combines a full-bleed looping video with responsive focal positioning, Askan Light display typography, dark frosted glass pills, and an inline waitlist capture form.",
+    "tags": [
+      "AI Wellness",
+      "Glassmorphism",
+      "Waitlist",
+      "Therapy"
+    ],
+    "previewImage": "/images/previews/aurai.webp",
+    "thumbnailImage": "/images/previews/aurai-thumb.webp",
+    "animationTypes": [
+      "Video Background",
+      "Typography",
+      "Minimal",
+      "Dark"
+    ],
+    "techniques": [
+      "Responsive video object-position focal shift",
+      "Dark frosted glass pills",
+      "Inline pill waitlist form"
+    ],
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Askan Light"
+    ],
+    "styles": [
+      "Glassmorphic",
+      "Luxury",
+      "Editorial"
+    ],
+    "theme": "dark",
+    "featured": true,
+    "popularity": 96,
+    "createdAt": "2026-12-25",
+    "demoRoute": "/aurai",
+    "layout": "cinematic",
+    "palette": {
+      "bg": "#151210",
+      "surface": "#241F1B",
+      "text": "#FFFFFF",
+      "accent": "#E6D5C3",
+      "muted": "#A8A29E",
+      "ink": "#FFFFFF"
+    },
+    "headline": "Your calm is",
+    "headlineItalic": "always within.",
+    "subline": "Aurai is your always-on wellness companion built by leading therapists.",
+    "ctaLabel": "Join the list",
+    "nav": [
+      "Story",
+      "Benefits",
+      "Connect"
+    ],
+    "stats": [
+      {
+        "value": "24/7",
+        "label": "Smart Therapy"
+      },
+      {
+        "value": "Live",
+        "label": "Real-time Healing"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Smart Therapy",
+        "subtitle": "Insights into outcomes",
+        "tag": "Feature 01"
+      }
+    ],
+    "mediaKeys": []
+  }
+]

@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@theme {
+  /* Official RovaWare light-theme tokens, sourced from rovaware.com production CSS. */
+  --color-graphite: #f6f7f9;
+  --color-graphite-2: #ffffff;
+  --color-graphite-3: #eceff4;
+  --color-cream: #0d0f14;
+  --color-cream-muted: #475569;
+  --color-gold: #2563eb;
+  --color-gold-soft: #4f46e5;
+  --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --line: rgba(15, 23, 42, 0.09);
+  --gold: #2563eb;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafc;
+  --bg-elevated: #eceff4;
+  --primary-accent: #6366f1;
+  --primary-accent-hover: #4f46e5;
+  --secondary-accent: #3b82f6;
+  --text: #0d0f14;
+  --text-muted: #475569;
+  --text-dim: #64748b;
+  --border: rgba(15, 23, 42, 0.09);
+  --border-hover: rgba(37, 99, 235, 0.42);
+}
+
+/* Live motion demos intentionally retain their original dark stage, while the product UI uses RovaWare light. */
+.rw-dark-stage {
+  color-scheme: dark;
+  --color-graphite: #0d0e10;
+  --color-graphite-2: #131519;
+  --color-graphite-3: #1a1d23;
+  --color-cream: #f3f0e8;
+  --color-cream-muted: #a5a096;
+  --color-gold: #cbae6e;
+  --color-gold-soft: #e2c88e;
+}
+
+html {
+  background-color: #f6f7f9;
+  color: #0d0f14;
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--color-cream);
+  overflow-x: hidden;
+}
+
+.font-display { font-family: var(--font-display); }
+.font-serif-display { font-family: var(--font-serif); }
+
+::selection {
+  background-color: rgba(37, 99, 235, 0.18);
+  color: #0d0f14;
+}
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: #f6f7f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; border: 2px solid #f6f7f9; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.container-rw {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(1.125rem, 3.5vw, 3.5rem);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.hairline-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+}
+
+.btn-gold {
+  background-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 8px 24px -14px rgba(37, 99, 235, 0.6);
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.btn-gold:hover {
+  background-color: #4f46e5;
+  box-shadow: 0 12px 32px -12px rgba(79, 70, 229, 0.45);
+}
+.btn-gold:active { transform: scale(0.98); }
+
+.btn-ghost {
+  background-color: rgba(15, 23, 42, 0.035);
+  color: #0d0f14;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+.btn-ghost:hover {
+  background-color: rgba(37, 99, 235, 0.07);
+  border-color: rgba(37, 99, 235, 0.32);
+}
+
+.text-balance { text-wrap: balance; }
+
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes marquee-x {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+.animate-marquee { animation: marquee-x 38s linear infinite; }
+.animate-marquee:hover { animation-play-state: paused; }
+
+@keyframes orbit-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-orbit-slow { animation: orbit-slow 60s linear infinite; }
+
+@keyframes shimmer-gold {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.95; }
+}
+.animate-pulse-gold { animation: shimmer-gold 4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee, .animate-orbit-slow, .animate-pulse-gold { animation: none !important; }
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
+
+html.reduce-motion-user .animate-marquee,
+html.reduce-motion-user .animate-orbit-slow,
+html.reduce-motion-user .animate-pulse-gold {
+  animation: none !important;
+}

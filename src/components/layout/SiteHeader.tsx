@@ -101,7 +101,19 @@ export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [hoveredHref, setHoveredHref] = useState<string | null>(null);
+  const [isEmbedded, setIsEmbedded] = useState(false);
   useBodyScrollLock(mobileOpen);
+
+  useEffect(() => {
+    try {
+      const embedded =
+        window.self !== window.top ||
+        new URLSearchParams(window.location.search).get("embed") === "1";
+      setIsEmbedded(embedded);
+    } catch {
+      setIsEmbedded(true);
+    }
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 18);
@@ -132,7 +144,13 @@ export default function SiteHeader() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
+      <header
+        className={
+          isEmbedded
+            ? "relative z-50 px-3 pt-3 sm:px-5 sm:pt-4"
+            : "sticky top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4"
+        }
+      >
         <div
           className={`mx-auto flex max-w-[1380px] items-center justify-between gap-4 rounded-full border px-3 transition-all duration-300 sm:px-4 ${
             scrolled
@@ -140,10 +158,12 @@ export default function SiteHeader() {
               : "h-[64px] border-slate-900/[0.08] bg-white/75 shadow-[0_10px_30px_-18px_rgba(15,23,42,0.18)] backdrop-blur-xl"
           }`}
         >
-          {/* Logo */}
-          <Link href="/" aria-label="RovaWare Motion home" className="shrink-0 pl-1 transition hover:opacity-80">
-            <BrandLockup />
-          </Link>
+          {/* Logo (hidden when embedded in rovaware.com/motion iframe) */}
+          {!isEmbedded && (
+            <Link href="/" aria-label="RovaWare Motion home" className="shrink-0 pl-1 transition hover:opacity-80">
+              <BrandLockup />
+            </Link>
+          )}
 
           {/* Centered minimal floating nav */}
           <nav
@@ -211,14 +231,6 @@ export default function SiteHeader() {
                   {savedSlugs.length}
                 </span>
               )}
-            </Link>
-
-            <Link
-              href="/start-a-project"
-              className="group hidden items-center gap-1.5 rounded-full bg-slate-950 px-4 py-2 text-[12.5px] font-semibold text-white transition hover:bg-blue-600 sm:inline-flex"
-            >
-              Start a Project
-              <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </Link>
 
             <button
@@ -318,13 +330,6 @@ export default function SiteHeader() {
               </div>
 
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <Link
-                  href="/start-a-project"
-                  onClick={() => setMobileOpen(false)}
-                  className="btn-gold inline-flex flex-1 items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-bold"
-                >
-                  Start a Project <ArrowUpRight className="h-4 w-4" />
-                </Link>
                 <a
                   href={BRAND_LINKS.website}
                   target="_blank"

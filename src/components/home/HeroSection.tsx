@@ -211,11 +211,11 @@ function ThreeSculpture() {
     ro.observe(host);
 
     let raf = 0;
-    const clock = new THREE.Clock();
+    const startTime = performance.now();
 
     const animate = () => {
       raf = requestAnimationFrame(animate);
-      const t = reduceMotion ? 0 : clock.getElapsedTime();
+      const t = reduceMotion ? 0 : (performance.now() - startTime) * 0.001;
 
       mouse.x += (mouse.tx - mouse.x) * 0.06;
       mouse.y += (mouse.ty - mouse.y) * 0.06;

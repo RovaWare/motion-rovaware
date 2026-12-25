@@ -42,7 +42,7 @@ export default function FeaturedSpotlight() {
                 className="flex h-full flex-col overflow-hidden rounded-3xl border border-slate-900/12 bg-white"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-black">
-                  <Link href={`/experience/${p.slug}`} className="block h-full w-full">
+                  <Link href={`/experience/${p.slug}`} className="relative block h-full w-full">
                     <Image
                       src={p.previewImage}
                       alt={`${p.title} concept website preview`}

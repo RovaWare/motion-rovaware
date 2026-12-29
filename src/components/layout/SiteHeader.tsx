@@ -91,6 +91,7 @@ const PRIMARY_NAV = [
   { label: "Explore", href: "/explore" },
   { label: "3D", href: "/3d-experiences" },
   { label: "Animations", href: "/animations" },
+  { label: "Games", href: "/game" },
   { label: "Collections", href: "/collections" },
   { label: "About", href: "/about" },
 ];

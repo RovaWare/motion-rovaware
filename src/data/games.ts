@@ -20,6 +20,14 @@ export const GAMES: GameEntry[] = [
     genre: "3D Racing · Three.js",
     embedUrl: "/game/f1/index.html",
   },
+  {
+    slug: "chaos-arena",
+    title: "Chaos Arena",
+    description:
+      "3D obstacle-survival arena game — dive, dodge, slide and survive five chaotic worlds with custom Rovo skins, hats, daily rewards, and AI rivals.",
+    genre: "3D Obstacle · Three.js",
+    embedUrl: "/game/chaos-arena/index.html",
+  },
 ];
 
 export function getGameBySlug(slug: string): GameEntry | undefined {

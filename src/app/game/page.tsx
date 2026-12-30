@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowUpRight, Gamepad2, Play } from "lucide-react";
 import { GAMES } from "@/data/games";
 
@@ -52,21 +51,18 @@ export default function GamesPage() {
               href={`/game/${game.slug}`}
               className="group overflow-hidden rounded-2xl border border-slate-900/10 bg-white transition hover:border-blue-600/35 hover:shadow-lg"
             >
-              <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
-                {game.previewImage ? (
-                  <Image
-                    src={game.previewImage}
-                    alt={game.title}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover transition duration-500 group-hover:scale-105"
-                  />
-                ) : (
-                  <div className="flex h-full w-full items-center justify-center text-white/30">
-                    <Gamepad2 className="h-10 w-10" />
-                  </div>
-                )}
-                <span className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full bg-black/70 px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-white backdrop-blur-md">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#07080d]">
+                <iframe
+                  src={game.embedUrl}
+                  title={`${game.title} live preview`}
+                  loading="lazy"
+                  tabIndex={-1}
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-0 top-0 h-[200%] w-[200%] origin-top-left scale-50 border-0"
+                  allow="autoplay"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/15 transition-opacity duration-300 group-hover:opacity-60" />
+                <span className="pointer-events-none absolute right-3 top-3 inline-flex items-center gap-1 rounded-full bg-black/75 px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-white backdrop-blur-md">
                   <Play className="h-3 w-3 text-blue-300" /> Play
                 </span>
               </div>

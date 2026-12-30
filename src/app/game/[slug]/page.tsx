@@ -41,7 +41,7 @@ export default async function GamePlayerPage({
       />
       <Link
         href="/game"
-        className="fixed bottom-3 left-1/2 z-[110] inline-flex -translate-x-1/2 items-center gap-1.5 rounded-full border border-white/20 bg-black/65 px-3.5 py-1.5 font-mono text-[11px] font-medium text-white backdrop-blur-md transition hover:bg-black/90"
+        className="fixed left-2 top-14 z-[110] inline-flex items-center gap-1 rounded-full border border-white/20 bg-black/65 px-2.5 py-1 font-mono text-[10px] font-medium text-white backdrop-blur-md transition hover:bg-black/90 sm:bottom-3 sm:left-1/2 sm:top-auto sm:-translate-x-1/2 sm:gap-1.5 sm:px-3.5 sm:py-1.5 sm:text-[11px]"
       >
         <ArrowLeft className="h-3 w-3" /> All Games
       </Link>

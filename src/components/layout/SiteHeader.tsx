@@ -254,15 +254,22 @@ export default function SiteHeader() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.22 }}
-            className="fixed inset-0 z-[80] overflow-y-auto bg-graphite"
+            data-lenis-prevent
+            className="fixed inset-0 z-[80] h-[100dvh] touch-pan-y overflow-y-auto overscroll-contain bg-graphite"
             role="dialog"
             aria-modal="true"
             aria-label="Navigation menu"
           >
-            <div className="container-rw flex h-[76px] items-center justify-between border-b border-slate-900/10">
-              <Link href="/" onClick={() => setMobileOpen(false)}>
-                <BrandLockup />
-              </Link>
+            <div
+              className={`container-rw flex items-center border-b border-slate-900/10 ${
+                isEmbedded ? "h-[60px] justify-end" : "h-[76px] justify-between"
+              }`}
+            >
+              {!isEmbedded && (
+                <Link href="/" onClick={() => setMobileOpen(false)}>
+                  <BrandLockup />
+                </Link>
+              )}
               <button
                 type="button"
                 onClick={() => setMobileOpen(false)}

@@ -130,6 +130,7 @@ export const NAV_ITEMS = [
   { label: "Websites", href: "/websites" },
   { label: "Animations", href: "/animations" },
   { label: "3D Experiences", href: "/3d-experiences" },
+  { label: "Games", href: "/game" },
   { label: "Sections", href: "/sections" },
   { label: "Backgrounds", href: "/backgrounds" },
   { label: "Collections", href: "/collections" },
